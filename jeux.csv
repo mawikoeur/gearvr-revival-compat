@@ -1,8 +1,9 @@
 Jeu,Identifiant,En 360,En casque,Version,Date,Commentaire
 A Night Sky,com.coatsink.nightsky,Jouable,,0.18.21,01/01/2027,
-Air Hockey VR,com.scarpelli.airhockeyvr,Défaut,,0.18.23,01/01/2027,"Ne se ferme plus, mais le ciel cache une partie du décor."
+Air Hockey VR,com.scarpelli.airhockeyvr,Se lance,,0.18.25,01/01/2027,"Image réparée par l'essai 2, automatique à partir de la 0.18.26."
 Angry Birds VR: Isle of Pigs,com.resolutiongames.abvriop.oculusgo,Bloqué par Oculus,,0.18.21,01/01/2027,S'arrête sur la vérification d'achat (Entitlement).
 Combat VR,br.com.netdinamica.combatvr,Jouable,,0.18.21,01/01/2027,Garder la gâchette appuyée pour tirer.
 Darkness Rollercoaster,com.creanet3d.drcgear2,Jouable,,0.18.21,01/01/2027,"Textures abîmées : un panneau brouillé, des panneaux vides. Corrigé en 0.18.22, à confirmer."
-Poco Eco,com.possiblegames.edge,Défaut,,0.18.23,01/01/2027,"L'image saute de gauche à droite, et des parties du décor manquent."
+Element,com.seismicgames.spyguy,Défaut,,0.18.25,01/01/2027,"Se lance, mais une grande partie du décor manque."
+Poco Eco,com.possiblegames.edge,Se lance,,0.18.25,01/01/2027,"Image réparée par l'essai 2, automatique à partir de la 0.18.26."
 Smash Hit VR,com.mediocre.smashhit.vr,Jouable,,0.18.21,01/01/2027,
