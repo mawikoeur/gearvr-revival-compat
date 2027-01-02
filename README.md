@@ -13,6 +13,8 @@ Ce dépôt ne contient que des résultats d'essais : ni jeu, ni lien de téléch
 | Version | Dernière version de GearVR Revival avec laquelle le jeu a été lancé |
 | Date | Jour de l'essai, jj/mm/aaaa |
 | Commentaire | Affiché dans la fiche du jeu. Entre guillemets s'il contient une virgule |
+| Modules | Corrections à forcer pour ce jeu, séparées par une espace : `profondeur`, `gles31`, `une_vue` ou `sans_lissage`, suivi de `=oui` ou `=non`. Vide : automatique |
+| Contrôleur | `Requis` si le jeu réclame un contrôleur. Vide : rien à signaler |
 
 | Mot | Sens |
 |---|---|
